@@ -78,6 +78,12 @@ h1,h2,h3,p{margin:0}
 .bsub{font-size:13px;color:#a3a7b0;display:flex;align-items:center;gap:10px}
 .bsub .link{color:#b9c2f2;font-size:13px}
 .boothint{position:absolute;bottom:22px;left:0;right:0;text-align:center;font-size:13px;color:#8c919b}
+.bootfoot{position:absolute;bottom:18px;left:16px;right:16px;display:flex;flex-direction:column;align-items:center;gap:8px}
+.bootfoot .boothint{position:static}
+.credits{margin:0;text-align:center;font-size:12px;line-height:1.6;color:#6f747d;letter-spacing:.02em}
+.credits b{font-weight:600;color:#b9bdc6}
+.credits a{color:#8c919b;text-decoration:none}
+.credits a:hover{color:#d6d9df;text-decoration:underline}
 @keyframes roll{0%{transform:translateX(-230px)}50%{transform:translateX(14px)}64%{transform:translateX(-6px)}76%,100%{transform:none}}
 @keyframes spin{0%{transform:rotate(-640deg)}50%{transform:rotate(40deg)}64%{transform:rotate(-16deg)}76%,100%{transform:none}}
 @keyframes beam{0%{transform:rotate(-5deg)}50%{transform:rotate(1.6deg)}64%{transform:rotate(-.8deg)}76%,100%{transform:none}}
@@ -429,7 +435,10 @@ input[type=range]{accent-color:var(--dark)}
     </div>
     <div class="bsub"><span id="bHint"></span><button class="link" id="bAddB" type="button" data-t="boot.addB"></button></div>
   </div>
-  <p class="boothint" data-t="boot.hintPort"></p>
+  <div class="bootfoot">
+    <p class="boothint" data-t="boot.hintPort"></p>
+    <p class="credits">Created by <b>Chen Mingyuan</b> &middot; <b>Liu Yanjun</b> <a href="mailto:liuyanjun0304@gmail.com">liuyanjun0304@gmail.com</a> &middot; <b>Zhu Sijin</b> <a href="mailto:zhu9317@gmail.com">zhu9317@gmail.com</a></p>
+  </div>
 </section>
 
 <!-- 01 calibration -->
